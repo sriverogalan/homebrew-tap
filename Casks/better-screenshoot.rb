@@ -16,8 +16,7 @@ cask "better-screenshoot" do
 
   app "Better Screenshoot.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Better Screenshoot.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Better Screenshoot.app"]
   end
 end
