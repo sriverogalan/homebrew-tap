@@ -2,7 +2,7 @@ cask "better-screenshoot" do
   version "0.10.2"
 
   on_arm do
-    url "https://github.com/sriverogalan/better-screenshoot/releases/download/v#{version}/Better.Screenshoot_#{version}_aarch64.dmg"
+    url "https://github.com/sriverogalan/better-screenshot/releases/download/v#{version}/Better.Screenshoot_#{version}_aarch64.dmg"
     sha256 "175eb506929534765a1abd74a6e6693e92a9a03ca19a0e6d9f9d6a7d8fd756ab"
   end
 
@@ -12,7 +12,7 @@ cask "better-screenshoot" do
 
   name "Better Screenshoot"
   desc "Screenshot tool with a built-in editor"
-  homepage "https://github.com/sriverogalan/better-screenshoot"
+  homepage "https://github.com/sriverogalan/better-screenshot"
 
   app "Better Screenshoot.app"
 

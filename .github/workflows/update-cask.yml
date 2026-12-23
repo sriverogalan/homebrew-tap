@@ -21,7 +21,7 @@ jobs:
           import os
           version = os.environ['VERSION']
           sha256_arm = os.environ['SHA256_ARM']
-          url_arm = f"https://github.com/sriverogalan/better-screenshoot/releases/download/v#{{version}}/Better.Screenshoot_#{{version}}_aarch64.dmg"
+          url_arm = f"https://github.com/sriverogalan/better-screenshot/releases/download/v#{{version}}/Better.Screenshoot_#{{version}}_aarch64.dmg"
           cask = f"""cask "better-screenshoot" do
             version "{version}"
 
@@ -36,7 +36,7 @@ jobs:
 
             name "Better Screenshoot"
             desc "Screenshot tool with a built-in editor"
-            homepage "https://github.com/sriverogalan/better-screenshoot"
+            homepage "https://github.com/sriverogalan/better-screenshot"
 
             app "Better Screenshoot.app"
 
