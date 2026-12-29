@@ -1,23 +1,25 @@
-# homebrew-better-screenshoot
+# homebrew-tap
 
-Homebrew tap for [Better Screenshoot](https://github.com/sriverogalan/better-screenshoot).
+Homebrew tap for [Zashot](https://github.com/sriverogalan/better-screenshoot), called Better Screenshoot before.
 
 ## Install
 
 ```sh
-brew install --cask sriverogalan/tap/better-screenshoot
+brew install --cask sriverogalan/tap/zashot
 ```
 
 ## Update
 
 ```sh
-brew upgrade --cask better-screenshoot
+brew update && brew upgrade --cask zashot
 ```
 
-## Maintainer release checklist
+If you installed `better-screenshoot`, `cask_renames.json` tells Homebrew its new name. You do not have to install it again.
 
-After running `scripts/release-mac.sh` in the main repo:
+## Releases
 
-1. Copy the `version` and `sha256` values from the cask bump block printed by the script.
-2. Update `Casks/better-screenshoot.rb` with the new `version` and `sha256` values, then commit and push to this repo.
-3. Publish the GitHub release draft on `sriverogalan/better-screenshoot`.
+A release of the app starts `.github/workflows/update-cask.yml`, which writes `Casks/zashot.rb`. By hand, with the version and the checksum of the DMG:
+
+```sh
+APP=Zashot VERSION=X.Y.Z SHA256_ARM=... python3 .github/update_cask.py
+```
