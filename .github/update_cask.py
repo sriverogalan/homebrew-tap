@@ -12,7 +12,7 @@ if not re.fullmatch(r"[0-9][0-9A-Za-z.+-]*", version) or not re.fullmatch(r"[0-9
 if app not in ("Zashot", "Better Screenshoot"):
     raise SystemExit(f"Unknown app name: {app}")
 
-repo = "https://github.com/sriverogalan/better-screenshoot"
+repo = "https://github.com/sriverogalan/zashot"
 dmg = app.replace(" ", ".")
 with open("Casks/zashot.rb", "w") as cask:
     cask.write(f"""cask "zashot" do

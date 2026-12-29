@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew tap for [Zashot](https://github.com/sriverogalan/better-screenshoot), called Better Screenshoot before.
+Homebrew tap for [Zashot](https://github.com/sriverogalan/zashot), called Better Screenshoot before.
 
 ## Install
 
