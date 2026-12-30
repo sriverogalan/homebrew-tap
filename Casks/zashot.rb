@@ -1,6 +1,6 @@
 cask "zashot" do
-  version "0.13.1"
-  sha256 "e23b92ee7a820adf53010a1c93fcfba56dca48d34134bc345273e16503e1f9f7"
+  version "0.13.2"
+  sha256 "5481de6fc240b9ab6109cdf0b22a2092943de21f1961a4ab853b670320cef6d3"
 
   url "https://github.com/sriverogalan/zashot/releases/download/v#{version}/Zashot_#{version}_aarch64.dmg"
   name "Zashot"
